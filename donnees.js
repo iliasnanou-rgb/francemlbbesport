@@ -51,7 +51,7 @@ window.DATA={
    "statut": "en_lice"
   },
   {
-   "nom": "Kosa",
+   "nom": "Faker",
    "role": "Gold",
    "statut": "en_lice"
   },
@@ -133,10 +133,10 @@ window.DATA={
    "fin": "19h32",
    "repos": [
     "Naroko",
-    "Bagi",
     "Isaac",
-    "Honour",
-    "Clopage"
+    "Clopage",
+    "Kodes",
+    "Milkoss"
    ]
   },
   {
@@ -145,10 +145,10 @@ window.DATA={
    "fin": "20h08",
    "repos": [
     "Amaury",
-    "Youyou",
     "Retriv",
-    "Starboy",
-    "Wrath"
+    "Wrath",
+    "Kodes",
+    "Milkoss"
    ]
   },
   {
@@ -157,10 +157,10 @@ window.DATA={
    "fin": "20h44",
    "repos": [
     "Ifreez",
-    "Oblivion",
     "Slayer",
-    "Milkoss",
-    "Mericless"
+    "Mericless",
+    "Bagi",
+    "Furki"
    ]
   },
   {
@@ -169,10 +169,10 @@ window.DATA={
    "fin": "21h20",
    "repos": [
     "Gwodzi",
+    "Faker",
+    "Boop",
     "Kephren",
-    "Kosa",
-    "Furki",
-    "Boop"
+    "Honour"
    ]
   },
   {
@@ -181,10 +181,10 @@ window.DATA={
    "fin": "21h56",
    "repos": [
     "Nexam",
-    "Shyno",
     "Chaperon",
-    "Kodes",
-    "Myzuki"
+    "Myzuki",
+    "Oblivion",
+    "Starboy"
    ]
   }
  ],
@@ -200,7 +200,7 @@ window.DATA={
      "nom": "Équipe 2",
      "joueurs": [
       {
-       "nom": "Ifreez",
+       "nom": "Gwodzi",
        "role": "Roam"
       },
       {
@@ -208,7 +208,7 @@ window.DATA={
        "role": "EXP"
       },
       {
-       "nom": "Kosa",
+       "nom": "Slayer",
        "role": "Gold"
       },
       {
@@ -216,7 +216,7 @@ window.DATA={
        "role": "Jungle"
       },
       {
-       "nom": "Mericless",
+       "nom": "Wrath",
        "role": "Mid"
       }
      ]
@@ -225,15 +225,15 @@ window.DATA={
      "nom": "Équipe 3",
      "joueurs": [
       {
-       "nom": "Amaury",
+       "nom": "Ifreez",
        "role": "Roam"
       },
       {
-       "nom": "Oblivion",
+       "nom": "Kephren",
        "role": "EXP"
       },
       {
-       "nom": "Chaperon",
+       "nom": "Retriv",
        "role": "Gold"
       },
       {
@@ -241,7 +241,7 @@ window.DATA={
        "role": "Jungle"
       },
       {
-       "nom": "Wrath",
+       "nom": "Boop",
        "role": "Mid"
       }
      ]
@@ -264,15 +264,15 @@ window.DATA={
        "role": "Roam"
       },
       {
-       "nom": "Kephren",
+       "nom": "Oblivion",
        "role": "EXP"
       },
       {
-       "nom": "Retriv",
+       "nom": "Chaperon",
        "role": "Gold"
       },
       {
-       "nom": "Milkoss",
+       "nom": "Honour",
        "role": "Jungle"
       },
       {
@@ -285,23 +285,23 @@ window.DATA={
      "nom": "Équipe 5",
      "joueurs": [
       {
-       "nom": "Gwodzi",
+       "nom": "Amaury",
        "role": "Roam"
       },
       {
-       "nom": "Youyou",
+       "nom": "Bagi",
        "role": "EXP"
       },
       {
-       "nom": "Slayer",
+       "nom": "Faker",
        "role": "Gold"
       },
       {
-       "nom": "Kodes",
+       "nom": "Youyou",
        "role": "Jungle"
       },
       {
-       "nom": "Boop",
+       "nom": "Mericless",
        "role": "Mid"
       }
      ]
@@ -320,23 +320,23 @@ window.DATA={
      "nom": "Équipe 2",
      "joueurs": [
       {
-       "nom": "Nexam",
+       "nom": "Ifreez",
        "role": "Roam"
       },
       {
-       "nom": "Bagi",
+       "nom": "Oblivion",
        "role": "EXP"
       },
       {
-       "nom": "Slayer",
+       "nom": "Faker",
        "role": "Gold"
       },
       {
-       "nom": "Furki",
+       "nom": "Starboy",
        "role": "Jungle"
       },
       {
-       "nom": "Myzuki",
+       "nom": "Clopage",
        "role": "Mid"
       }
      ]
@@ -345,23 +345,23 @@ window.DATA={
      "nom": "Équipe 3",
      "joueurs": [
       {
-       "nom": "Gwodzi",
+       "nom": "Naroko",
        "role": "Roam"
       },
       {
-       "nom": "Shyno",
+       "nom": "Kephren",
        "role": "EXP"
       },
       {
-       "nom": "Isaac",
+       "nom": "Slayer",
        "role": "Gold"
       },
       {
-       "nom": "Milkoss",
+       "nom": "Honour",
        "role": "Jungle"
       },
       {
-       "nom": "Boop",
+       "nom": "Mericless",
        "role": "Mid"
       }
      ]
@@ -380,23 +380,23 @@ window.DATA={
      "nom": "Équipe 4",
      "joueurs": [
       {
-       "nom": "Naroko",
+       "nom": "Nexam",
        "role": "Roam"
       },
       {
-       "nom": "Oblivion",
+       "nom": "Shyno",
        "role": "EXP"
       },
       {
-       "nom": "Kosa",
+       "nom": "Isaac",
        "role": "Gold"
       },
       {
-       "nom": "Kodes",
+       "nom": "Youyou",
        "role": "Jungle"
       },
       {
-       "nom": "Clopage",
+       "nom": "Boop",
        "role": "Mid"
       }
      ]
@@ -405,11 +405,11 @@ window.DATA={
      "nom": "Équipe 5",
      "joueurs": [
       {
-       "nom": "Ifreez",
+       "nom": "Gwodzi",
        "role": "Roam"
       },
       {
-       "nom": "Kephren",
+       "nom": "Bagi",
        "role": "EXP"
       },
       {
@@ -417,11 +417,11 @@ window.DATA={
        "role": "Gold"
       },
       {
-       "nom": "Honour",
+       "nom": "Furki",
        "role": "Jungle"
       },
       {
-       "nom": "Mericless",
+       "nom": "Myzuki",
        "role": "Mid"
       }
      ]
@@ -444,36 +444,11 @@ window.DATA={
        "role": "Roam"
       },
       {
-       "nom": "Kephren",
+       "nom": "Shyno",
        "role": "EXP"
       },
       {
        "nom": "Isaac",
-       "role": "Gold"
-      },
-      {
-       "nom": "Kodes",
-       "role": "Jungle"
-      },
-      {
-       "nom": "Wrath",
-       "role": "Mid"
-      }
-     ]
-    },
-    {
-     "nom": "Équipe 3",
-     "joueurs": [
-      {
-       "nom": "Nexam",
-       "role": "Roam"
-      },
-      {
-       "nom": "Youyou",
-       "role": "EXP"
-      },
-      {
-       "nom": "Kosa",
        "role": "Gold"
       },
       {
@@ -482,6 +457,31 @@ window.DATA={
       },
       {
        "nom": "Myzuki",
+       "role": "Mid"
+      }
+     ]
+    },
+    {
+     "nom": "Équipe 3",
+     "joueurs": [
+      {
+       "nom": "Gwodzi",
+       "role": "Roam"
+      },
+      {
+       "nom": "Youyou",
+       "role": "EXP"
+      },
+      {
+       "nom": "Retriv",
+       "role": "Gold"
+      },
+      {
+       "nom": "Milkoss",
+       "role": "Jungle"
+      },
+      {
+       "nom": "Clopage",
        "role": "Mid"
       }
      ]
@@ -500,11 +500,11 @@ window.DATA={
      "nom": "Équipe 4",
      "joueurs": [
       {
-       "nom": "Gwodzi",
+       "nom": "Naroko",
        "role": "Roam"
       },
       {
-       "nom": "Bagi",
+       "nom": "Oblivion",
        "role": "EXP"
       },
       {
@@ -512,7 +512,7 @@ window.DATA={
        "role": "Gold"
       },
       {
-       "nom": "Starboy",
+       "nom": "Kodes",
        "role": "Jungle"
       },
       {
@@ -525,23 +525,23 @@ window.DATA={
      "nom": "Équipe 5",
      "joueurs": [
       {
-       "nom": "Naroko",
+       "nom": "Nexam",
        "role": "Roam"
       },
       {
-       "nom": "Shyno",
+       "nom": "Kephren",
        "role": "EXP"
       },
       {
-       "nom": "Retriv",
+       "nom": "Faker",
        "role": "Gold"
       },
       {
-       "nom": "Furki",
+       "nom": "Starboy",
        "role": "Jungle"
       },
       {
-       "nom": "Clopage",
+       "nom": "Wrath",
        "role": "Mid"
       }
      ]
@@ -568,15 +568,15 @@ window.DATA={
        "role": "EXP"
       },
       {
-       "nom": "Chaperon",
+       "nom": "Retriv",
        "role": "Gold"
       },
       {
-       "nom": "Milkoss",
+       "nom": "Starboy",
        "role": "Jungle"
       },
       {
-       "nom": "Clopage",
+       "nom": "Myzuki",
        "role": "Mid"
       }
      ]
@@ -585,7 +585,7 @@ window.DATA={
      "nom": "Équipe 3",
      "joueurs": [
       {
-       "nom": "Ifreez",
+       "nom": "Nexam",
        "role": "Roam"
       },
       {
@@ -593,7 +593,7 @@ window.DATA={
        "role": "EXP"
       },
       {
-       "nom": "Retriv",
+       "nom": "Slayer",
        "role": "Gold"
       },
       {
@@ -601,7 +601,7 @@ window.DATA={
        "role": "Jungle"
       },
       {
-       "nom": "Mericless",
+       "nom": "Clopage",
        "role": "Mid"
       }
      ]
@@ -624,15 +624,15 @@ window.DATA={
        "role": "Roam"
       },
       {
-       "nom": "Shyno",
+       "nom": "Oblivion",
        "role": "EXP"
       },
       {
-       "nom": "Slayer",
+       "nom": "Isaac",
        "role": "Gold"
       },
       {
-       "nom": "Honour",
+       "nom": "Furki",
        "role": "Jungle"
       },
       {
@@ -645,23 +645,23 @@ window.DATA={
      "nom": "Équipe 5",
      "joueurs": [
       {
-       "nom": "Nexam",
+       "nom": "Ifreez",
        "role": "Roam"
       },
       {
-       "nom": "Oblivion",
+       "nom": "Shyno",
        "role": "EXP"
       },
       {
-       "nom": "Isaac",
+       "nom": "Chaperon",
        "role": "Gold"
       },
       {
-       "nom": "Starboy",
+       "nom": "Milkoss",
        "role": "Jungle"
       },
       {
-       "nom": "Myzuki",
+       "nom": "Mericless",
        "role": "Mid"
       }
      ]
@@ -680,23 +680,23 @@ window.DATA={
      "nom": "Équipe 2",
      "joueurs": [
       {
-       "nom": "Gwodzi",
+       "nom": "Naroko",
        "role": "Roam"
       },
       {
-       "nom": "Oblivion",
+       "nom": "Shyno",
        "role": "EXP"
       },
       {
-       "nom": "Retriv",
+       "nom": "Faker",
        "role": "Gold"
       },
       {
-       "nom": "Honour",
+       "nom": "Furki",
        "role": "Jungle"
       },
       {
-       "nom": "Boop",
+       "nom": "Clopage",
        "role": "Mid"
       }
      ]
@@ -705,23 +705,23 @@ window.DATA={
      "nom": "Équipe 3",
      "joueurs": [
       {
-       "nom": "Naroko",
+       "nom": "Amaury",
        "role": "Roam"
       },
       {
-       "nom": "Kephren",
+       "nom": "Bagi",
        "role": "EXP"
       },
       {
-       "nom": "Slayer",
+       "nom": "Retriv",
        "role": "Gold"
       },
       {
-       "nom": "Starboy",
+       "nom": "Milkoss",
        "role": "Jungle"
       },
       {
-       "nom": "Clopage",
+       "nom": "Boop",
        "role": "Mid"
       }
      ]
@@ -748,15 +748,15 @@ window.DATA={
        "role": "EXP"
       },
       {
-       "nom": "Isaac",
+       "nom": "Slayer",
        "role": "Gold"
       },
       {
-       "nom": "Furki",
+       "nom": "Honour",
        "role": "Jungle"
       },
       {
-       "nom": "Mericless",
+       "nom": "Wrath",
        "role": "Mid"
       }
      ]
@@ -765,23 +765,23 @@ window.DATA={
      "nom": "Équipe 5",
      "joueurs": [
       {
-       "nom": "Amaury",
+       "nom": "Gwodzi",
        "role": "Roam"
       },
       {
-       "nom": "Bagi",
+       "nom": "Kephren",
        "role": "EXP"
       },
       {
-       "nom": "Kosa",
+       "nom": "Isaac",
        "role": "Gold"
       },
       {
-       "nom": "Milkoss",
+       "nom": "Kodes",
        "role": "Jungle"
       },
       {
-       "nom": "Wrath",
+       "nom": "Mericless",
        "role": "Mid"
       }
      ]
@@ -1598,7 +1598,7 @@ window.DATA={
      "nom": "Équipe rouge",
      "joueurs": [
       {
-       "nom": "Cabendish",
+       "nom": "Cavendish",
        "k": 3,
        "d": 3,
        "a": 16,
@@ -1687,7 +1687,7 @@ window.DATA={
      "nom": "Équipe bleue",
      "joueurs": [
       {
-       "nom": "Cabendish",
+       "nom": "Cavendish",
        "k": 9,
        "d": 0,
        "a": 18,
@@ -2156,7 +2156,8 @@ window.DATA={
    "winrate": 0.5673,
    "kda": 1.96,
    "mode": "team",
-   "cat": ""
+   "cat": "",
+   "equipe": "service95"
   },
   {
    "pseudo": "RAOK",
@@ -2177,13 +2178,14 @@ window.DATA={
    "cat": "2"
   },
   {
-   "pseudo": "Cabendish",
+   "pseudo": "Cavendish",
    "role": "Mid",
    "stars": 411.0,
    "winrate": 0.6122,
    "kda": 4.19,
    "mode": "solo",
-   "cat": "1"
+   "cat": "1",
+   "equipe": "vk-infinity"
   },
   {
    "pseudo": "Arkant",
@@ -2228,7 +2230,8 @@ window.DATA={
    "winrate": 0.6344,
    "kda": 3.69,
    "mode": "team",
-   "cat": ""
+   "cat": "",
+   "equipe": "vk-revelation"
   },
   {
    "pseudo": "Jin Break",
@@ -2247,7 +2250,7 @@ window.DATA={
    "kda": 3.08,
    "mode": "team",
    "cat": "TEAM",
-   "equipe": "Gascom Legacy"
+   "equipe": "gascom-legacy"
   },
   {
    "pseudo": "Js",
@@ -2256,7 +2259,8 @@ window.DATA={
    "winrate": 0.6401,
    "kda": 4.38,
    "mode": "solo",
-   "cat": "2"
+   "cat": "2",
+   "equipe": "vk-unrated"
   },
   {
    "pseudo": "Kxnji",
@@ -2310,7 +2314,8 @@ window.DATA={
    "winrate": 0.6142,
    "kda": 3.52,
    "mode": "solo",
-   "cat": "1"
+   "cat": "1",
+   "equipe": "vk-infinity"
   },
   {
    "pseudo": "Yang",
@@ -2365,7 +2370,7 @@ window.DATA={
    "kda": 3.84,
    "mode": "team",
    "cat": "TEAM",
-   "equipe": "Gascom Legacy"
+   "equipe": "gascom-legacy"
   },
   {
    "pseudo": "Saitama",
@@ -2374,7 +2379,8 @@ window.DATA={
    "winrate": 0.7173,
    "kda": 5.2,
    "mode": "solo",
-   "cat": "1"
+   "cat": "1",
+   "equipe": "vk-infinity"
   },
   {
    "pseudo": "Skyview",
@@ -2420,7 +2426,7 @@ window.DATA={
    "kda": 3.65,
    "mode": "team",
    "cat": "TEAM",
-   "equipe": "Gascom Legacy"
+   "equipe": "gascom-legacy"
   },
   {
    "pseudo": "Zeck",
@@ -2430,7 +2436,7 @@ window.DATA={
    "kda": 2.75,
    "mode": "team",
    "cat": "TEAM",
-   "equipe": "Gascom Legacy"
+   "equipe": "gascom-legacy"
   },
   {
    "pseudo": "Escaliente",
@@ -2440,16 +2446,17 @@ window.DATA={
    "kda": 4.76,
    "mode": "team",
    "cat": "TEAM",
-   "equipe": "Katany"
+   "equipe": "katany"
   },
   {
-   "pseudo": "Indraa_",
+   "pseudo": "Indraa",
    "role": "Jungle",
    "stars": 215.0,
    "winrate": 0.6008,
    "kda": 4.31,
    "mode": "team",
-   "cat": ""
+   "cat": "",
+   "equipe": "service95"
   },
   {
    "pseudo": "Sora ft Greec",
@@ -2495,7 +2502,7 @@ window.DATA={
    "kda": 3.43,
    "mode": "team",
    "cat": "TEAM",
-   "equipe": "Gascom Legacy"
+   "equipe": "gascom-legacy"
   },
   {
    "pseudo": "Zayn",
@@ -2504,7 +2511,8 @@ window.DATA={
    "winrate": 0.649,
    "kda": 3.81,
    "mode": "solo",
-   "cat": "1"
+   "cat": "1",
+   "equipe": "vk-infinity"
   },
   {
    "pseudo": "Mog",
@@ -2513,7 +2521,8 @@ window.DATA={
    "winrate": 0.557,
    "kda": 4.24,
    "mode": "team",
-   "cat": ""
+   "cat": "",
+   "equipe": "service95"
   },
   {
    "pseudo": "Komi",
@@ -2522,7 +2531,8 @@ window.DATA={
    "winrate": 0.5902,
    "kda": 5.11,
    "mode": "team",
-   "cat": ""
+   "cat": "",
+   "equipe": "service95"
   },
   {
    "pseudo": "Psyduck",
@@ -2531,7 +2541,8 @@ window.DATA={
    "winrate": 0.6132,
    "kda": 3.4,
    "mode": "team",
-   "cat": ""
+   "cat": "",
+   "equipe": "service95"
   },
   {
    "pseudo": "El Jojo Mericless",
@@ -2558,7 +2569,8 @@ window.DATA={
    "winrate": 0.7334,
    "kda": 6.4,
    "mode": "solo",
-   "cat": ""
+   "cat": "",
+   "equipe": "vk-revelation"
   },
   {
    "pseudo": "Tsuna",
@@ -2568,7 +2580,7 @@ window.DATA={
    "kda": 3.71,
    "mode": "team",
    "cat": "TEAM",
-   "equipe": "Katany"
+   "equipe": "katany"
   },
   {
    "pseudo": "Korosky",
@@ -2578,7 +2590,7 @@ window.DATA={
    "kda": 3.59,
    "mode": "team",
    "cat": "TEAM",
-   "equipe": "Katany"
+   "equipe": "katany"
   },
   {
    "pseudo": "Merri",
@@ -2588,7 +2600,7 @@ window.DATA={
    "kda": 2.7,
    "mode": "team",
    "cat": "TEAM",
-   "equipe": "Katany"
+   "equipe": "katany"
   },
   {
    "pseudo": "Kai",
@@ -2598,7 +2610,7 @@ window.DATA={
    "kda": 6.04,
    "mode": "team",
    "cat": "TEAM",
-   "equipe": "Katany"
+   "equipe": "katany"
   },
   {
    "pseudo": "Twtv Snooose",
@@ -2617,6 +2629,186 @@ window.DATA={
    "kda": null,
    "mode": "solo",
    "cat": "2"
+  },
+  {
+   "pseudo": "Azémileneza",
+   "role": "",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-revelation"
+  },
+  {
+   "pseudo": "Butcher",
+   "role": "",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-revelation"
+  },
+  {
+   "pseudo": "Yuu",
+   "role": "",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-revelation"
+  },
+  {
+   "pseudo": "Oblivion",
+   "role": "EXP",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-infinity"
+  },
+  {
+   "pseudo": "Slayer",
+   "role": "Gold",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-infinity"
+  },
+  {
+   "pseudo": "Izanagi",
+   "role": "",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-infinity"
+  },
+  {
+   "pseudo": "gueko",
+   "role": "Roam",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-unrated"
+  },
+  {
+   "pseudo": "locko",
+   "role": "Jungle",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-unrated"
+  },
+  {
+   "pseudo": "albert",
+   "role": "Roam",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-unrated"
+  },
+  {
+   "pseudo": "radouane",
+   "role": "Gold",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-unrated"
+  },
+  {
+   "pseudo": "hamdax",
+   "role": "Jungle",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-unrated"
+  },
+  {
+   "pseudo": "baggy",
+   "role": "EXP",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-unrated"
+  },
+  {
+   "pseudo": "ciel",
+   "role": "Gold",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-unrated"
+  },
+  {
+   "pseudo": "paranoia",
+   "role": "Roam",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-unrated"
+  },
+  {
+   "pseudo": "waka",
+   "role": "EXP",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-unrated"
+  },
+  {
+   "pseudo": "rohroh",
+   "role": "Gold",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-unrated"
+  },
+  {
+   "pseudo": "decimated",
+   "role": "EXP",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-unrated"
+  },
+  {
+   "pseudo": "milkoss",
+   "role": "Jungle",
+   "stars": null,
+   "winrate": null,
+   "kda": null,
+   "mode": "team",
+   "cat": "",
+   "equipe": "vk-unrated"
   }
  ],
  "vkroster": {
@@ -2832,11 +3024,260 @@ window.DATA={
    ]
   }
  },
+ "vkequipes": [
+  {
+   "id": "service95",
+   "nom": "Service95",
+   "capitaine": "Komi",
+   "type": "equipe",
+   "couleur": "#3EA6FF",
+   "logo": "",
+   "membres": [
+    {
+     "pseudo": "Komi",
+     "role": "Roam"
+    },
+    {
+     "pseudo": "Indraa",
+     "role": "Jungle"
+    },
+    {
+     "pseudo": "Psyduck",
+     "role": "Gold"
+    },
+    {
+     "pseudo": "Farbenspien",
+     "role": "EXP"
+    },
+    {
+     "pseudo": "Mog",
+     "role": "Mid"
+    }
+   ],
+   "remplacants": []
+  },
+  {
+   "id": "vk-revelation",
+   "nom": "VK Révélation",
+   "capitaine": "Dyzzer",
+   "type": "equipe",
+   "couleur": "#F2B84B",
+   "logo": "",
+   "membres": [
+    {
+     "pseudo": "Azémileneza",
+     "role": ""
+    },
+    {
+     "pseudo": "Dyzzer",
+     "role": "EXP"
+    },
+    {
+     "pseudo": "Kyrox",
+     "role": "Jungle"
+    },
+    {
+     "pseudo": "Butcher",
+     "role": ""
+    },
+    {
+     "pseudo": "Yuu",
+     "role": ""
+    }
+   ],
+   "remplacants": []
+  },
+  {
+   "id": "katany",
+   "nom": "Katany",
+   "capitaine": "Escaliente",
+   "type": "equipe",
+   "couleur": "#E5484D",
+   "logo": "",
+   "membres": [
+    {
+     "pseudo": "Escaliente",
+     "role": "Mid"
+    },
+    {
+     "pseudo": "Tsuna",
+     "role": "Roam"
+    },
+    {
+     "pseudo": "Korosky",
+     "role": "Jungle"
+    },
+    {
+     "pseudo": "Merri",
+     "role": "EXP"
+    },
+    {
+     "pseudo": "Kai",
+     "role": "Gold"
+    }
+   ],
+   "remplacants": []
+  },
+  {
+   "id": "gascom-legacy",
+   "nom": "Gascom Legacy",
+   "capitaine": "Fallin",
+   "type": "equipe",
+   "couleur": "#43B581",
+   "logo": "",
+   "membres": [
+    {
+     "pseudo": "Fallin",
+     "role": "Roam"
+    },
+    {
+     "pseudo": "Ryuk",
+     "role": "Gold"
+    },
+    {
+     "pseudo": "Miaou",
+     "role": "Jungle"
+    },
+    {
+     "pseudo": "Nyr0h",
+     "role": "EXP"
+    },
+    {
+     "pseudo": "Zeck",
+     "role": "Mid"
+    }
+   ],
+   "remplacants": []
+  },
+  {
+   "id": "vk-infinity",
+   "nom": "VK Infinity",
+   "capitaine": "Naroko",
+   "type": "equipe",
+   "couleur": "#8F63FF",
+   "logo": "",
+   "membres": [
+    {
+     "pseudo": "Oblivion",
+     "role": "EXP"
+    },
+    {
+     "pseudo": "Zayn",
+     "role": "Gold"
+    },
+    {
+     "pseudo": "Naroko",
+     "role": "Roam"
+    },
+    {
+     "pseudo": "Saitama",
+     "role": "Jungle"
+    },
+    {
+     "pseudo": "Cavendish",
+     "role": "Mid"
+    }
+   ],
+   "remplacants": [
+    {
+     "pseudo": "Slayer",
+     "role": "Gold"
+    },
+    {
+     "pseudo": "Izanagi",
+     "role": ""
+    }
+   ]
+  },
+  {
+   "id": "vk-unrated",
+   "nom": "VK Unrated",
+   "capitaine": "gueko",
+   "type": "flex",
+   "couleur": "#A8A8B3",
+   "logo": "",
+   "membres": [
+    {
+     "pseudo": "gueko",
+     "role": "Roam"
+    },
+    {
+     "pseudo": "locko",
+     "role": "Jungle"
+    },
+    {
+     "pseudo": "albert",
+     "role": "Roam"
+    },
+    {
+     "pseudo": "radouane",
+     "role": "Gold"
+    },
+    {
+     "pseudo": "Js",
+     "role": "Mid"
+    },
+    {
+     "pseudo": "hamdax",
+     "role": "Jungle"
+    },
+    {
+     "pseudo": "baggy",
+     "role": "EXP"
+    },
+    {
+     "pseudo": "ciel",
+     "role": "Gold"
+    },
+    {
+     "pseudo": "paranoia",
+     "role": "Roam"
+    },
+    {
+     "pseudo": "waka",
+     "role": "EXP"
+    },
+    {
+     "pseudo": "rohroh",
+     "role": "Gold"
+    },
+    {
+     "pseudo": "decimated",
+     "role": "EXP"
+    },
+    {
+     "pseudo": "milkoss",
+     "role": "Jungle"
+    }
+   ],
+   "remplacants": []
+  }
+ ],
+ "vkprogramme": [
+  {
+   "id": "p1",
+   "iso": "2026-12-18T21:00:00+01:00",
+   "a": "vk-infinity",
+   "b": "vk-revelation",
+   "type": "Amical",
+   "format": "BO3",
+   "score": null
+  },
+  {
+   "id": "p2",
+   "iso": "2026-12-19T21:00:00+01:00",
+   "a": "service95",
+   "b": "katany",
+   "type": "Amical",
+   "format": "BO3",
+   "score": null
+  }
+ ],
  "config": {
   "liens": {
    "instagram": "https://www.instagram.com/teamfra_esports/",
    "twitch": "https://www.twitch.tv/heartemolga",
-   "discord": ""
+   "discord": "https://discord.gg/3aGh3jbAW"
   },
   "googleClientId": "",
   "staffEmails": []
